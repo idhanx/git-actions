@@ -11,6 +11,6 @@ jobs :
         - name: Check current directory
           run: pwd
         - name: check error
-          run: exit -1
+          run: exit 1
         - name: Print python version
           run: python --version
