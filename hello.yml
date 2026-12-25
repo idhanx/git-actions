@@ -1,0 +1,16 @@
+name : My First Workflow
+on : push
+jobs : 
+  explore :
+      runs-on: ubuntu-latest
+      steps:
+        - name: Print message 
+          run: echo "Hello Dhanush"
+        - name: Check operating system 
+          run: uname -a
+        - name: Check current directory
+          run: pwd
+        - name: check error
+          run: exit -1
+        - name: Print python version
+          run: python --version
