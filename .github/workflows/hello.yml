@@ -10,5 +10,7 @@ jobs :
           run: uname -a
         - name: Check current directory
           run: pwd
+        - name: check error
+          run: exit 1
         - name: Print python version
           run: python --version
